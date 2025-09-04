@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 1728px;
+    height: 1117px;
+    background: #000000;
+}
+p{
+    color: white;
+}
+h4{
+    font-family: Chillax;
+    font-weight: 500px;
+    font-style: Medium;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+}
+h1{
+    font-family: Clash Grotesk;
+    font-weight: 500px;
+    font-style: Medium;
+    font-size: 80px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: white;
+}
+button{
+    width: 176px;
+    height: 70px;
+    border-radius: 8px;
+    gap: 10px;
+    border-color: #734aec;
+    background-color: #2b059f;
+    color: white;
+}
+button:hover{
+    background-color: black;
+    color: white;
+}
